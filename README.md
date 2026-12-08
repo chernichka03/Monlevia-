@@ -29,7 +29,7 @@ Monlevia объединяет повседневные финансовые за
 
 <table>
 <tr><td align="center"><img src="screenshots/01_История_и_поиск.png" width="245" alt="История операций"/><br/><b>Вся история под рукой</b></td><td align="center"><img src="screenshots/02_Финансовые_цели.png" width="245" alt="Финансовые цели"/><br/><b>Копите на важное</b></td><td align="center"><img src="screenshots/03_Профиль_и_настройки.png" width="245" alt="Профиль и настройки"/><br/><b>Настройте под себя</b></td></tr>
-<tr><td align="center"><img src="docs/review-1.6.8/credits-empty.png" width="245" alt="Кредиты и обязательства"/><br/><b>Контролируйте обязательства</b></td><td align="center"><img src="screenshots/05_Накопительные_фонды.png" width="245" alt="Накопительные фонды"/><br/><b>Создавайте финансовый резерв</b></td><td align="center"><img src="screenshots/06_Защищенный_вход.png" width="245" alt="Защищённый вход"/><br/><b>Защищённый доступ</b></td></tr>
+<tr><td align="center"><img src="screenshots/04_Архив_погашенных_долгов.png" width="245" alt="Кредиты и обязательства"/><br/><b>Контролируйте обязательства</b></td><td align="center"><img src="screenshots/05_Накопительные_фонды.png" width="245" alt="Накопительные фонды"/><br/><b>Создавайте финансовый резерв</b></td><td align="center"><img src="screenshots/06_Защищенный_вход.png" width="245" alt="Защищённый вход"/><br/><b>Защищённый доступ</b></td></tr>
 </table>
 
 ## Возможности
