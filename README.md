@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="app/src/main/res/drawable-nodpi/launcher_foreground.png" alt="Логотип Monlevia" width="118" />
+<img src="screenshots/00_Логотип_Monlevia.png" alt="Логотип Monlevia" width="118" />
 
 # Monlevia
 
@@ -28,8 +28,8 @@ Monlevia объединяет повседневные финансовые за
 > Реальные снимки интерфейса из Android Studio-проекта. Часть изображений сделана при проверке более ранних версий интерфейса; экран входа представлен из версии 1.6.10.
 
 <table>
-<tr><td align="center"><img src="docs/review-1.6.9/history-search.png" width="245" alt="История операций"/><br/><b>Вся история под рукой</b></td><td align="center"><img src="docs/review-1.6.9/goals.png" width="245" alt="Финансовые цели"/><br/><b>Копите на важное</b></td><td align="center"><img src="docs/review-1.6.9/profile.png" width="245" alt="Профиль и настройки"/><br/><b>Настройте под себя</b></td></tr>
-<tr><td align="center"><img src="docs/review-1.6.8/credits-empty.png" width="245" alt="Кредиты и обязательства"/><br/><b>Контролируйте обязательства</b></td><td align="center"><img src="docs/review-1.6.7/fund-open.png" width="245" alt="Накопительные фонды"/><br/><b>Создавайте финансовый резерв</b></td><td align="center"><img src="docs/review-1.6.10/cold-login.png" width="245" alt="Защищённый вход"/><br/><b>Защищённый доступ</b></td></tr>
+<tr><td align="center"><img src="screenshots/01_История_и_поиск.png" width="245" alt="История операций"/><br/><b>Вся история под рукой</b></td><td align="center"><img src="screenshots/02_Финансовые_цели.png" width="245" alt="Финансовые цели"/><br/><b>Копите на важное</b></td><td align="center"><img src="screenshots/03_Профиль_и_настройки.png" width="245" alt="Профиль и настройки"/><br/><b>Настройте под себя</b></td></tr>
+<tr><td align="center"><img src="docs/review-1.6.8/credits-empty.png" width="245" alt="Кредиты и обязательства"/><br/><b>Контролируйте обязательства</b></td><td align="center"><img src="screenshots/05_Накопительные_фонды.png" width="245" alt="Накопительные фонды"/><br/><b>Создавайте финансовый резерв</b></td><td align="center"><img src="screenshots/06_Защищенный_вход.png" width="245" alt="Защищённый вход"/><br/><b>Защищённый доступ</b></td></tr>
 </table>
 
 ## Возможности
